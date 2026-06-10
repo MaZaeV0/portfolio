@@ -1,0 +1,148 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Руслан Мазаев — Senior Python Backend Developer</title>
+    <link rel="stylesheet" href="{% static 'main/css/style.css' %}">
+</head>
+<body>
+
+<nav class="nav">
+    <a href="#beginning" class="nav-link">В начале</a>
+    <a href="#journey" class="nav-link">Путь</a>
+    <a href="#craft" class="nav-link">Чем я владею</a>
+    <a href="#projects" class="nav-link">Проекты</a>
+    <a href="#contact" class="nav-link">Контакты</a>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-visual">
+            <div class="hero-shape"></div>
+        </div>
+        <p class="hero-label reveal-text">Senior Python Backend Developer</p>
+        <h1 class="hero-name reveal-text" data-delay="0.2">Руслан Мазаев</h1>
+        <p class="hero-location reveal-text" data-delay="0.4">Москва</p>
+    </div>
+</section>
+
+<section id="beginning" class="chapter">
+    <div class="chapter-content">
+        <h2 class="chapter-number reveal-up">001</h2>
+        <h3 class="chapter-title reveal-up" data-delay="0.15">В начале</h3>
+        <div class="chapter-text">
+            <p class="reveal-up" data-delay="0.3">Меня зовут Руслан. Более четырёх лет я создаю бэкенд-системы, которые выдерживают высокие нагрузки и работают без сбоев.</p>
+            <p class="reveal-up" data-delay="0.4">Мой путь начался с фриланса и собственных стартапов — я писал код для заказчиков, запускал MVP, автоматизировал бизнес-процессы. Каждый проект учил чему-то новому: сначала — как вообще работает веб, потом — как делать его надёжным и быстрым.</p>
+            <p class="reveal-up" data-delay="0.5">Со временем пришло понимание: лучший код — тот, которого не замечают. Пользователь не должен думать о том, как устроена система. Она просто работает.</p>
+        </div>
+    </div>
+</section>
+
+<section id="journey" class="chapter">
+    <div class="chapter-content">
+        <h2 class="chapter-number reveal-up">002</h2>
+        <h3 class="chapter-title reveal-up" data-delay="0.15">Путь</h3>
+
+        <div class="journey-item reveal-right" data-delay="0.2">
+            <div class="journey-dot"></div>
+            <div class="journey-period">2023–2025</div>
+            <div class="journey-body">
+                <h4 class="journey-company">Tinkoff</h4>
+                <p class="journey-role">Python Developer</p>
+                <p class="journey-desc">Разработка высоконагруженных микросервисов для банковской системы. Оптимизация производительности API, проектирование архитектуры, работа с огромными объёмами транзакций.</p>
+            </div>
+        </div>
+
+        <div class="journey-item reveal-right" data-delay="0.35">
+            <div class="journey-dot"></div>
+            <div class="journey-period">2021–2023</div>
+            <div class="journey-body">
+                <h4 class="journey-company">EPAM Systems</h4>
+                <p class="journey-role">Backend Developer</p>
+                <p class="journey-desc">Участие в крупных зарубежных проектах. Работа в международной команде, интеграция с внешними сервисами, код-ревью и менторство.</p>
+            </div>
+        </div>
+
+        <div class="journey-item reveal-right" data-delay="0.5">
+            <div class="journey-dot"></div>
+            <div class="journey-period">2020–2021</div>
+            <div class="journey-body">
+                <h4 class="journey-company">Фриланс / Стартап</h4>
+                <p class="journey-role">Python Developer</p>
+                <p class="journey-desc">Разработка веб-приложений и API на заказ. Создание MVP для стартапов. Первый серьёзный опыт работы с микросервисами.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="craft" class="chapter">
+    <div class="chapter-content">
+        <h2 class="chapter-number reveal-up">003</h2>
+        <h3 class="chapter-title reveal-up" data-delay="0.15">Чем я владею</h3>
+        <div class="chapter-text">
+            <p class="reveal-up" data-delay="0.3">Python — мой основной инструмент. <span class="tech-word" data-word="Django">Django</span> и <span class="tech-word" data-word="FastAPI">FastAPI</span> — фреймворки, в которых я чувствую себя уверенно. Знаю, как спроектировать REST API, настроить базы данных (<span class="tech-word" data-word="PostgreSQL">PostgreSQL</span>, <span class="tech-word" data-word="MySQL">MySQL</span>, <span class="tech-word" data-word="MongoDB">MongoDB</span>), выстроить очередь через <span class="tech-word" data-word="RabbitMQ">RabbitMQ</span> или <span class="tech-word" data-word="Kafka">Kafka</span>.</p>
+            <p class="reveal-up" data-delay="0.4">Работаю с <span class="tech-word" data-word="Docker">Docker</span> и <span class="tech-word" data-word="Kubernetes">Kubernetes</span>, настраиваю CI/CD, пишу тесты на <span class="tech-word" data-word="Pytest">Pytest</span>. Использую <span class="tech-word" data-word="Redis">Redis</span> для кэширования, <span class="tech-word" data-word="Celery">Celery</span> для фоновых задач, <span class="tech-word" data-word="Asyncio">Asyncio</span> для асинхронных операций.</p>
+            <p class="reveal-up" data-delay="0.5">Но главное — я умею не просто писать код, а решать проблемы. Технологии — это инструменты. Важнее — понимать, какой из них применить и когда.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="chapter">
+    <div class="chapter-content">
+        <h2 class="chapter-number reveal-up">004</h2>
+        <h3 class="chapter-title reveal-up" data-delay="0.15">Проекты</h3>
+
+        <div class="project-item reveal-up" data-delay="0.2">
+            <div class="project-line"></div>
+            <h4 class="project-name">Payment Gateway API</h4>
+            <p class="project-stack">FastAPI · PostgreSQL · Redis · Docker</p>
+            <p class="project-desc">Высоконагруженный API для обработки платежей с поддержкой множества провайдеров, кэшированием и асинхронными очередями.</p>
+        </div>
+
+        <div class="project-item reveal-up" data-delay="0.3">
+            <div class="project-line"></div>
+            <h4 class="project-name">E-commerce Platform</h4>
+            <p class="project-stack">Django · Celery · RabbitMQ · PostgreSQL</p>
+            <p class="project-desc">Бэкенд для маркетплейса с микросервисной архитектурой, асинхронной обработкой задач и event-driven коммуникацией.</p>
+        </div>
+
+        <div class="project-item reveal-up" data-delay="0.4">
+            <div class="project-line"></div>
+            <h4 class="project-name">Analytics Dashboard</h4>
+            <p class="project-stack">FastAPI · MongoDB · Kafka · Kubernetes</p>
+            <p class="project-desc">Сервис сбора и анализа событий в реальном времени с потоковой обработкой данных.</p>
+        </div>
+
+        <div class="project-item reveal-up" data-delay="0.5">
+            <div class="project-line"></div>
+            <h4 class="project-name">Notification Service</h4>
+            <p class="project-stack">FastAPI · Redis · Celery · Docker</p>
+            <p class="project-desc">Централизованный сервис уведомлений с поддержкой email, push и SMS, асинхронной доставкой и шаблонизацией.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="chapter chapter-last">
+    <div class="chapter-content">
+        <h2 class="chapter-number reveal-up">005</h2>
+        <h3 class="chapter-title reveal-up" data-delay="0.15">Связаться</h3>
+        <div class="chapter-text">
+            <p class="reveal-up" data-delay="0.3">Я открыт к интересным предложениям и новым знакомствам. Если у вас есть проект, идея или просто хотите сказать «привет» — пишите!</p>
+        </div>
+        <div class="contact-links">
+            <a href="https://t.me/filinmbb" target="_blank" class="contact-link reveal-up" data-delay="0.4"><span class="contact-icon">✈️</span> Telegram: @filinmbb</a>
+            <a href="#" class="contact-link reveal-up" data-delay="0.5"><span class="contact-icon">💻</span> GitHub (скоро)</a>
+            <a href="mailto:ruslan.mazaev.05@mail.ru" class="contact-link reveal-up" data-delay="0.6"><span class="contact-icon">✉️</span> ruslan.mazaev.05@mail.ru</a>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>&copy; 2025 Руслан Мазаев</p>
+</footer>
+
+<script src="{% static 'main/js/main.js' %}"></script>
+</body>
+</html>

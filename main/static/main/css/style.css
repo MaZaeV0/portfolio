@@ -1,0 +1,411 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: #0a0a0a;
+    color: #e8e8e8;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ======= NAVIGATION ======= */
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    padding: 24px 20px;
+    background: rgba(10, 10, 10, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.nav-link {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px;
+    color: #555;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 1px;
+    background: #ea80b0;
+    transition: width 0.3s;
+}
+
+.nav-link:hover {
+    color: #ea80b0;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link.active {
+    color: #ea80b0;
+}
+
+/* ======= HERO ======= */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 120px 20px 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    text-align: center;
+    position: relative;
+}
+
+.hero-visual {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.hero-shape {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, rgba(234, 128, 176, 0.08), rgba(234, 128, 176, 0.02) 50%, transparent 70%);
+    animation: pulse 4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: translate(-50%,-50%) scale(1); opacity: 0.6; }
+    50% { transform: translate(-50%,-50%) scale(1.1); opacity: 1; }
+}
+
+.hero-label {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: clamp(14px, 1.5vw, 16px);
+    color: #ea80b0;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.hero-name {
+    font-size: clamp(48px, 8vw, 96px);
+    font-weight: 400;
+    letter-spacing: -2px;
+    line-height: 1.1;
+    margin-bottom: 16px;
+}
+
+.hero-location {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 15px;
+    color: #555;
+}
+
+/* ======= CHAPTERS ======= */
+.chapter {
+    padding: 120px 20px;
+    position: relative;
+}
+
+.chapter:last-of-type {
+    padding-bottom: 80px;
+}
+
+.chapter-content {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.chapter-number {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px;
+    color: #333;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+    font-weight: 400;
+}
+
+.chapter-title {
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 400;
+    margin-bottom: 40px;
+    letter-spacing: -1px;
+    line-height: 1.2;
+}
+
+.chapter-text p {
+    font-size: 17px;
+    color: #b0b0b0;
+    margin-bottom: 20px;
+}
+
+.chapter-text p:last-child {
+    margin-bottom: 0;
+}
+
+/* ======= JOURNEY ======= */
+.journey-item {
+    margin-bottom: 48px;
+    position: relative;
+    padding-left: 120px;
+}
+
+.journey-item:last-child {
+    margin-bottom: 0;
+}
+
+.journey-dot {
+    display: none;
+}
+
+.journey-period {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    position: absolute;
+    left: 0;
+    top: 2px;
+    font-size: 13px;
+    color: #555;
+    letter-spacing: 0.5px;
+}
+
+.journey-company {
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 4px;
+}
+
+.journey-role {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 14px;
+    color: #ea80b0;
+    margin-bottom: 10px;
+}
+
+.journey-desc {
+    font-size: 16px;
+    color: #888;
+    line-height: 1.7;
+}
+
+/* ======= PROJECTS ======= */
+.project-item {
+    margin-bottom: 36px;
+    padding-bottom: 36px;
+    border-bottom: 1px solid #1a1a1a;
+    position: relative;
+}
+
+.project-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.project-line {
+    display: none;
+}
+
+.project-name {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 4px;
+    transition: color 0.3s;
+}
+
+.project-item:hover .project-name {
+    color: #ea80b0;
+}
+
+.project-stack {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 12px;
+    color: #ea80b0;
+    letter-spacing: 0.3px;
+    margin-bottom: 10px;
+}
+
+.project-desc {
+    font-size: 15px;
+    color: #888;
+    line-height: 1.6;
+}
+
+/* ======= TECH WORDS ======= */
+.tech-word {
+    color: #ea80b0;
+    cursor: pointer;
+    position: relative;
+    transition: text-shadow 0.3s;
+}
+
+.tech-word:hover {
+    text-shadow: 0 0 20px rgba(234, 128, 176, 0.3);
+}
+
+/* ======= CONTACT ======= */
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.contact-link {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 16px;
+    color: #888;
+    transition: color 0.3s, transform 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+}
+
+.contact-link:hover {
+    color: #ea80b0;
+    transform: translateX(8px);
+}
+
+.contact-icon {
+    font-size: 18px;
+}
+
+.chapter-last .chapter-text p {
+    margin-bottom: 0;
+}
+
+/* ======= FOOTER ======= */
+.footer {
+    text-align: center;
+    padding: 40px 20px 60px;
+    border-top: 1px solid #1a1a1a;
+}
+
+.footer p {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px;
+    color: #444;
+}
+
+/* ======= ANIMATIONS ======= */
+.reveal-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal-up.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal-right.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.reveal-text {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal-text.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ======= MOBILE ======= */
+@media (max-width: 768px) {
+    .nav {
+        gap: 16px;
+        padding: 16px;
+        flex-wrap: wrap;
+    }
+
+    .nav-link {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 80vh;
+        padding: 100px 20px 60px;
+    }
+
+    .hero-visual {
+        width: 280px;
+        height: 280px;
+    }
+
+    .chapter {
+        padding: 80px 20px;
+    }
+
+    .journey-item {
+        padding-left: 0;
+    }
+
+    .journey-period {
+        position: static;
+        margin-bottom: 6px;
+        display: block;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav {
+        gap: 10px;
+    }
+
+    .nav-link {
+        font-size: 10px;
+    }
+
+    .hero-name {
+        letter-spacing: -1px;
+    }
+
+    .hero-visual {
+        width: 200px;
+        height: 200px;
+    }
+}
